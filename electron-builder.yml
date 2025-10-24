@@ -1,0 +1,84 @@
+appId: com.dearme.app
+productName: Dear Me
+directories:
+  output: dist/installers
+  buildResources: build
+files:
+  - dist/**/*
+  - node_modules/**/*
+  - package.json
+  - "!**/*.ts"
+  - "!**/*.tsx"
+  - "!src/**/*"
+  - "!tests/**/*"
+  - "!.github/**/*"
+  - "!docs/**/*"
+  - "!**/*.map"
+  - "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}"
+  - "!**/node_modules/.bin"
+asarUnpack:
+  - node_modules/better-sqlite3/**/*
+  - node_modules/argon2/**/*
+  - node_modules/keytar/**/*
+extraResources:
+  - from: assets
+    to: assets
+    filter:
+      - "**/*"
+mac:
+  category: public.app-category.productivity
+  icon: assets/icon.icns
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.inherit.plist
+  target:
+    - dmg
+    - pkg
+    - zip
+dmg:
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications
+win:
+  icon: assets/icon.ico
+  publisherName: Dear Me Team
+  target:
+    - nsis
+    - msi
+    - portable
+  certificateFile: ${env.WINDOWS_CERTIFICATE_FILE}
+  certificatePassword: ${env.WINDOWS_CERTIFICATE_PASSWORD}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  license: LICENSE.txt
+linux:
+  icon: assets/icon.png
+  category: Office
+  target:
+    - AppImage
+    - deb
+    - snap
+  desktop:
+    Name: Dear Me
+    Comment: Write letters to your future self
+    Categories: Office;Productivity;
+appImage:
+  license: LICENSE.txt
+publish:
+  provider: github
+  owner: dearme
+  repo: dear-me-app
+  releaseType: draft
+protocols:
+  - name: dearme
+    schemes:
+      - dearme

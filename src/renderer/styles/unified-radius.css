@@ -1,0 +1,153 @@
+/* ========== Modern Cute Unified Border Radius ========== */
+/* توحيد border-radius في كل حاجة عشان التناسق اللطيف */
+
+:root {
+  /* Pages - No radius for full-width content */
+  --radius-page: 0;
+  /* Cards - Cute rounded corners */
+  --radius-card: var(--radius-cute-lg);
+  --radius-card-lg: var(--radius-cute-xl);
+  /* Buttons - Slightly less rounded for modern look */
+  --radius-button: var(--radius-cute);
+  --radius-button-lg: 20px;
+  /* Form elements */
+  --radius-input: var(--radius-cute);
+  /* Modals - Very rounded for prominence */
+  --radius-modal: var(--radius-cute-xl);
+  /* Mobile frame - Maximum cuteness */
+  --radius-mobile: var(--radius-cute-xl);
+}
+
+/* Pages & Layout */
+.mobile-layout,
+.page-container,
+.content-wrapper {
+  border-radius: var(--radius-page);
+}
+
+/* Cards - Different sizes for hierarchy */
+.mobile-card,
+.cute-card,
+.letter-card,
+.stats-card {
+  border-radius: var(--radius-card);
+}
+
+.hero-card,
+.feature-card,
+.section-card {
+  border-radius: var(--radius-card-lg);
+}
+
+/* Buttons */
+.btn,
+.button,
+button {
+  border-radius: var(--radius-button);
+}
+
+.btn-lg,
+.btn-primary,
+.btn-cta {
+  border-radius: var(--radius-button-lg);
+}
+
+/* Form Elements */
+input,
+textarea,
+select {
+  border-radius: var(--radius-input);
+}
+
+/* Modals & Dialogs */
+.modal,
+.dialog,
+.popup {
+  border-radius: var(--radius-modal);
+}
+
+/* Header */
+.mobile-header {
+  border-radius: var(--radius-page);
+}
+
+@media (min-width: 768px) {
+  .mobile-header {
+    border-radius: var(--radius-mobile) var(--radius-mobile) 0 0;
+  }
+}
+
+/* Footer Navigation */
+.mobile-bottom-nav,
+.mobile-nav {
+  border-radius: 0 0 var(--radius-mobile) var(--radius-mobile);
+}
+
+/* Sidebar */
+.sidebar-menu {
+  border-radius: var(--radius-page);
+}
+
+.sidebar-header {
+  border-radius: 0 0 var(--radius-card-lg) var(--radius-card-lg);
+}
+
+/* Mobile Frame */
+.mobile-frame {
+  border-radius: var(--radius-mobile);
+}
+
+.mobile-frame-container {
+  border-radius: var(--radius-mobile);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767px) {
+  .mobile-frame {
+    border-radius: var(--radius-page);
+  }
+
+  .mobile-header {
+    border-radius: var(--radius-page);
+  }
+
+  .mobile-bottom-nav,
+  .mobile-nav {
+    border-radius: var(--radius-page);
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-frame {
+    border-radius: var(--radius-mobile);
+  }
+
+  .mobile-frame-container {
+    border-radius: var(--radius-mobile);
+  }
+}
+
+/* Special Elements */
+.floating-action-btn,
+.fab {
+  border-radius: 50%;
+}
+
+.avatar,
+.user-avatar {
+  border-radius: 50%;
+}
+
+.badge,
+.notification-badge {
+  border-radius: var(--radius-cute);
+}
+
+.tooltip {
+  border-radius: var(--radius-cute);
+}
+
+/* Animation for radius changes */
+* {
+  transition: border-radius var(--transition-base);
+}

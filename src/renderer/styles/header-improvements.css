@@ -1,0 +1,263 @@
+/* ========== Cute Modern Header ========== */
+/* هيدر لطيف وجميل ومتطور */
+
+.mobile-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow-cute);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.dark .mobile-header {
+  background: var(--color-surface);
+  border-bottom-color: var(--color-border);
+  box-shadow: var(--shadow-cute-lg);
+}
+
+.mobile-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 100%;
+  height: 56px;
+}
+
+/* Header Logo */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.header-logo-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-cute-lg);
+  flex-shrink: 0;
+  font-size: 1.5rem;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: all var(--transition-base);
+}
+
+.header-logo-icon:hover {
+  transform: scale(1.05) rotate(5deg);
+  box-shadow: var(--shadow-glow);
+}
+
+.dark .header-logo-icon {
+  box-shadow: var(--shadow-cute-xl);
+}
+
+/* Header Title */
+.header-title {
+  font-family: var(--font-family-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  line-height: 1.2;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 2px 8px rgba(var(--color-primary-rgb), 0.1);
+}
+
+.dark .header-title {
+  color: var(--color-text);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* Header Icon Button */
+.header-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-cute);
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+}
+
+.header-btn:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-primary);
+  transform: scale(1.05);
+  box-shadow: var(--shadow-cute);
+}
+
+.header-btn:active {
+  transform: scale(0.95);
+}
+
+.dark .header-btn {
+  color: var(--color-text-secondary);
+}
+
+.dark .header-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-cute);
+}
+
+/* Notification Badge */
+.notification-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 12px;
+  height: 12px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  border: 3px solid var(--color-surface);
+  box-shadow: var(--shadow-cute);
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.dark .notification-badge {
+  border-color: var(--color-surface);
+  box-shadow: var(--shadow-cute-lg);
+}
+
+/* Menu Button Special */
+.menu-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-cute);
+  background: var(--color-surface);
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-base);
+}
+
+.dark .menu-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--color-border);
+}
+
+.menu-btn:hover {
+  background: var(--gradient-primary);
+  color: white;
+  transform: scale(1.05);
+  box-shadow: var(--shadow-cute-lg);
+  border-color: transparent;
+}
+
+/* RTL Support */
+.rtl .mobile-header-content {
+  direction: rtl;
+}
+
+.rtl .header-logo {
+  flex-direction: row-reverse;
+}
+
+.rtl .header-actions {
+  flex-direction: row-reverse;
+}
+
+.rtl .notification-badge {
+  right: auto;
+  left: 8px;
+}
+
+/* Responsive Header */
+@media (max-width: 375px) {
+  .mobile-header {
+    padding: 1rem;
+  }
+
+  .header-title {
+    font-size: 1.25rem;
+  }
+
+  .header-logo-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .header-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .menu-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-header {
+    border-radius: var(--radius-cute-xl) var(--radius-cute-xl) 0 0;
+    margin: 0 1rem;
+  }
+}
+
+/* Header Animation */
+.header-enter {
+  animation: slideInDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Icon sizes for header */
+.header-icon-sm {
+  width: 20px;
+  height: 20px;
+}
+
+.header-icon-md {
+  width: 24px;
+  height: 24px;
+}
+
+.header-icon-lg {
+  width: 28px;
+  height: 28px;
+}

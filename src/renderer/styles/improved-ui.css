@@ -1,0 +1,357 @@
+/* ========== Improved UI Styles ========== */
+/* تحسينات شاملة للألوان والتنسيق */
+
+/* تحسين الألوان في Light Mode */
+:root {
+  --color-primary: #0ea5e9;
+  --color-secondary: #d946ef;
+  --color-accent: #f97316;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+/* تحسين الألوان في Dark Mode */
+.dark {
+  --color-primary: #38bdf8;
+  --color-secondary: #e879f9;
+  --color-accent: #fb923c;
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+}
+
+/* تحسين Header */
+.mobile-header {
+  background: var(--color-card);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.dark .mobile-header {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* تحسين Navigation */
+.mobile-nav {
+  background: var(--color-card);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.dark .mobile-nav {
+  box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* تحسين الأزرار */
+.btn-icon {
+  color: var(--color-text-secondary);
+  transition: all 0.2s ease;
+}
+
+.btn-icon:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-primary);
+  transform: scale(1.05);
+}
+
+.btn-icon:active {
+  transform: scale(0.95);
+}
+
+/* تحسين Navigation Items */
+.mobile-nav-item {
+  color: var(--color-text-muted);
+  transition: all 0.2s ease;
+}
+
+.mobile-nav-item:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.mobile-nav-item.active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.mobile-nav-item.active svg {
+  color: var(--color-primary);
+}
+
+/* تحسين Cards */
+.mobile-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.dark .mobile-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.mobile-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.dark .mobile-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* تحسين FAB */
+.mobile-fab {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.dark .mobile-fab {
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.4);
+}
+
+.mobile-fab:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(14, 165, 233, 0.4);
+}
+
+.mobile-fab:active {
+  transform: scale(0.95);
+}
+
+/* تحسين الأشكال */
+.rounded-cute {
+  border-radius: 12px;
+}
+
+.rounded-cute-lg {
+  border-radius: 16px;
+}
+
+.rounded-cute-xl {
+  border-radius: 20px;
+}
+
+/* تحسين الظلال */
+.shadow-cute {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dark .shadow-cute {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-cute-lg {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dark .shadow-cute-lg {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.shadow-cute-xl {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.dark .shadow-cute-xl {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* تحسين النصوص */
+.text-gradient-primary {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+/* تحسين Inputs */
+input, textarea, select {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: 8px;
+  padding: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+/* تحسين الـ Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+.badge-success {
+  background: var(--color-success);
+  color: white;
+}
+
+.badge-warning {
+  background: var(--color-warning);
+  color: white;
+}
+
+.badge-error {
+  background: var(--color-error);
+  color: white;
+}
+
+/* تحسين Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+/* تحسين Animations */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* تحسين الـ Loading */
+.loading-spinner {
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* تحسين التباعد */
+.p-page {
+  padding: 1rem;
+}
+
+.p-section {
+  padding: 1.5rem;
+}
+
+.gap-page {
+  gap: 1rem;
+}
+
+.gap-section {
+  gap: 1.5rem;
+}
+
+/* تحسين الـ Dividers */
+.divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 1rem 0;
+}
+
+.divider-vertical {
+  width: 1px;
+  background: var(--color-border);
+  margin: 0 1rem;
+}
+
+/* تحسين Empty States */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.empty-state-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 1rem;
+  color: var(--color-text-disabled);
+}
+
+/* تحسين الـ Overlays */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  z-index: 40;
+}
+
+.dark .overlay {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* تحسين الـ Modals */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--color-card);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  z-index: 50;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
